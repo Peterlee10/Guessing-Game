@@ -1,0 +1,125 @@
+
+/* RESET */
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+/* BASE (Mobile-first) */
+body {
+  font-family: "Mulish", sans-serif;
+  background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  color: #fff;
+  text-align: center;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 1.5rem;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 350px; /* keeps layout neat on mobile */
+}
+
+h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+#thinking {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+#feedback,
+#guessesLeft {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+#feedback {
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.success {
+  color: #4caf50;
+}
+.error {
+  color: #f44336;
+}
+.warning {
+  color: #ff9800;
+}
+
+#guessInput {
+  width: 100%;
+  max-width: 120px;
+  height: 40px;
+  padding: 10px;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+button {
+  width: 100px;
+  height: 40px;
+  border-radius: 100px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+}
+
+/* TABLETS */
+@media screen and (min-width: 561px) and (max-width: 900px) {
+  section {
+    max-width: 450px;
+    padding: 2rem;
+  }
+  h1 {
+    font-size: 36px;
+  }
+  #thinking {
+    font-size: 22px;
+  }
+}
+
+/* DESKTOP */
+@media screen and (min-width: 901px) {
+  section {
+    max-width: 700px;
+    padding: 2.5rem;
+  }
+  h1 {
+    font-size: 45px;
+  }
+  #thinking {
+    font-size: 28px;
+  }
+  #feedback,
+  #guessesLeft {
+    font-size: 20px;
+  }
+  div {
+    flex-direction: row;
+    gap: 20px;
+  }
+}
